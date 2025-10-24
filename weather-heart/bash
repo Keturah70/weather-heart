@@ -1,0 +1,11 @@
+# Initialize Git repository
+git init
+
+# Add all files
+git add .
+
+# Create initial commit
+git commit -m "Initial commit: Weather Heart - Global Love Experience"
+
+# Create main branch (if needed)
+git branch -M main
